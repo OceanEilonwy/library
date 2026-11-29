@@ -413,4 +413,5 @@ jobs:
 
             Check downloads against SHA256SUMS. Source code: this repository (AGPL-3.0-or-later).
           files: artifacts/*
+          make_latest: false
           fail_on_unmatched_files: true
